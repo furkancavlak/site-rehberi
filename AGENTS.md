@@ -1,4 +1,4 @@
-<!-- Kademe: Proje -->
+<!-- Kademe: Açık -->
 # Site yapan ajan için
 
 Sen bu dosyayı okuyan ajansın. Kullanıcı bu rehberle bir firmaya site yaptıracak.
